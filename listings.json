@@ -1,5 +1,155 @@
 [
  {
+  "id": "175d707af305",
+  "source_id": "mgny",
+  "source_name": "MGNY Consulting",
+  "source_url": "https://mgnyconsulting.com/listings/",
+  "found_at": "2026-12-08T21:58:41.587Z",
+  "title": "1215 Fulton Street aka 12 Halsey Street",
+  "text": "12 Halsey Street, Brooklyn, New York",
+  "links": [
+   {
+    "text": "1215 Fulton Street aka 12 Halsey Street 12 Halsey Street, Brooklyn, New York $126,583 - $198,510 3 Units",
+    "url": "https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street/"
+   }
+  ],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "8c65a1b6e4ee",
+  "source_id": "mgny",
+  "source_name": "MGNY Consulting",
+  "source_url": "https://mgnyconsulting.com/listings/",
+  "found_at": "2026-12-08T21:58:41.587Z",
+  "title": "$126,583 - $198,510",
+  "text": "",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "dc19e5587ef5",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-08T21:58:41.587Z",
+  "title": null,
+  "text": "2 offerings · 2 units available",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "17859137ac2f",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-08T21:58:41.587Z",
+  "title": null,
+  "text": "Studio · 60% AMI\n$1,004.00/mo",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    0
+   ],
+   "rents": [
+    1004
+   ]
+  }
+ },
+ {
+  "id": "70ea8f68f0fd",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-08T21:58:41.587Z",
+  "title": null,
+  "text": "1 | $40,271 | $71,280",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "df5563b7b559",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-08T21:58:41.587Z",
+  "title": null,
+  "text": "2 | $40,271 | $81,420\n1 bed · 60% AMI\n$1,098.00/mo",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    1
+   ],
+   "rents": [
+    1098
+   ]
+  }
+ },
+ {
+  "id": "e1c88594791e",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-08T21:58:41.587Z",
+  "title": null,
+  "text": "1 | $46,373 | $71,280",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "67583690ef15",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-08T21:58:41.587Z",
+  "title": null,
+  "text": "2 | $46,373 | $81,420",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "474acefdeb11",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-08T21:58:41.587Z",
+  "title": null,
+  "text": "3 | $46,373 | $91,620",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "e4c9d08fd53f",
   "source_id": "pronto",
   "source_name": "Pronto Housing",
