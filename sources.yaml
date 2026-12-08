@@ -23,6 +23,7 @@ sources:
   - id: acj
     name: ACJ International Realty
     url: https://www.acjinternationalrealty.com/affordable-re-rentals
+    note: In Dec 2026 this address redirected to the homepage; the page may have moved.
 
   - id: afny
     name: AFNY
@@ -59,6 +60,7 @@ sources:
   - id: ihr
     name: IHR Re-Rentals
     url: https://ihrerentals.com/
+    note: The homepage shows few unit details; listings may be posted elsewhere on the site.
 
   - id: kgupright
     name: KG Upright
@@ -161,5 +163,6 @@ sources:
 
   - id: yournh
     name: Your Neighborhood Housing
-    url: https://yourneighborhoodhousing.com/
+    # The homepage only links here ("View Listings").
+    url: https://yourneighborhoodhousing.com/available-listings-1
     js: true

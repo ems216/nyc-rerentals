@@ -79,7 +79,13 @@ export async function closeBrowser() {
 }
 
 export async function fetchWithBrowser(url) {
-  const browser = await getBrowser();
+  let browser;
+  try {
+    browser = await getBrowser();
+  } catch (err) {
+    browserPromise = null;
+    throw new FetchError(`headless browser would not start (${err.message.split('\n')[0]})`, { retry: false });
+  }
   const context = await browser.newContext({ userAgent: USER_AGENT, locale: 'en-US', viewport: { width: 1280, height: 2000 } });
   try {
     const page = await context.newPage();

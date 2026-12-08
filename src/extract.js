@@ -23,7 +23,18 @@ const GLOBAL_IGNORE = [
   /cookies?\b.*\b(accept|consent|use)|privacy policy|terms of (use|service)/i,
   /^(skip to (main )?content|menu|search|close|home|back to top|loading\.*|share|print)$/i,
   /^(follow us|subscribe|sign up for our newsletter)/i,
+  // Empty or error states of listing widgets: never a listing, and they come and go.
+  /^(sorry,? )?(there are )?no (results|listings|units|vacancies|apartments|properties)( (were )?found| available| at this time| right now)*[.!]?$/i,
+  /^(error loading|failed to load|unable to load|could not load)\b.{0,60}$/i,
+  /^please try again( later)?[.!]?$/i,
 ];
+
+// The page loaded, but its listings widget failed: count it as down, not as content.
+const BROKEN_WIDGET = /\b(error loading listings|failed to load listings|unable to load listings|could not load listings)\b/i;
+
+export function looksBroken(html) {
+  return BROKEN_WIDGET.test(html.replace(/<script[\s\S]*?<\/script>/gi, ''));
+}
 
 const BLOCKED_PAGE = /(just a moment\.\.\.|verify you are (a )?human|attention required|access denied|checking your browser|enable javascript and cookies to continue|are you a robot|request unsuccessful\. incapsula|cf-browser-verification|captcha)/i;
 
@@ -89,10 +100,12 @@ export function extractBlocks(html, { url, root = null, ignore = [] }) {
 
   const blocks = [];
   let heading = null;
+  let headingLevel = 1;
   let buf = '';
   let links = [];
 
   const headingStack = [];
+  const outline = []; // outline[2] = latest <h2> text, etc.
   const flush = (tag, node) => {
     const text = collapse(buf);
     buf = '';
@@ -106,14 +119,24 @@ export function extractBlocks(html, { url, root = null, ignore = [] }) {
     if (text && [...GLOBAL_IGNORE, ...ignore].some((re) => re.test(text))) return;
     if (!/[a-z0-9]/i.test(text)) return;
     const isHeading = HEADING.test(tag ?? '');
-    blocks.push({ text, heading: isHeading ? null : heading, isHeading, isRow: tag === 'tr', links: dedupeLinks(myLinks) });
+    // Only headings above the one this block sits under (or above itself, for a heading).
+    const level = isHeading ? Number(tag[1]) : heading ? headingLevel : 1;
+    // The page's outline above this block ("Current Vacancies" > ...), so a
+    // building that moves into a new section counts as new there.
+    const section = outline.slice(1, level).filter(Boolean).join(' > ') || null;
+    blocks.push({ text, heading: isHeading ? null : heading, section, isHeading, isRow: tag === 'tr', links: dedupeLinks(myLinks) });
+    if (isHeading) {
+      outline[level] = text;
+      outline.length = level + 1;
+    }
     if (isHeading && node) {
       heading = text;
+      headingLevel = Number(tag[1]);
       // The heading labels what follows it inside its container (a card, a
       // section); once that container ends, the previous heading applies again.
       let scope = node.parent;
       while (scope?.parent && scope !== $root.get(0) && collapse($(scope).text()) === collapse($(node).text())) scope = scope.parent;
-      headingStack.push({ scope, heading: text });
+      headingStack.push({ scope, heading: text, level: headingLevel });
     }
   };
 
@@ -170,7 +193,10 @@ export function extractBlocks(html, { url, root = null, ignore = [] }) {
       headingStack.pop();
       popped = true;
     }
-    if (popped) heading = headingStack.at(-1)?.heading ?? null;
+    if (popped) {
+      heading = headingStack.at(-1)?.heading ?? null;
+      headingLevel = headingStack.at(-1)?.level ?? 1;
+    }
   };
 
   function pushLink(a) {

@@ -9,7 +9,7 @@ import { normalize } from './extract.js';
 import { tagListing } from './tags.js';
 
 export function fingerprint(block) {
-  const key = (block.heading ? normalize(block.heading) + '␞' : '') + normalize(block.text);
+  const key = (block.section ? normalize(block.section) + '␟' : '') + (block.heading ? normalize(block.heading) + '␞' : '') + normalize(block.text);
   return createHash('sha256').update(key).digest('hex').slice(0, 16);
 }
 

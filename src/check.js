@@ -11,7 +11,7 @@
 import { appendFileSync, readFileSync } from 'node:fs';
 import { parseArgs } from 'node:util';
 import { loadSources } from './sources.js';
-import { extractBlocks, looksBlocked } from './extract.js';
+import { extractBlocks, looksBlocked, looksBroken } from './extract.js';
 import { findNew, makeListing } from './detect.js';
 import { FetchError, closeBrowser, fetchPlain, fetchWithBrowser, withRetries } from './fetch.js';
 import { readJson, readSeen, writeJson, writeSeen } from './store.js';
@@ -43,6 +43,7 @@ async function checkSource(source, prev, now) {
           : await fetchPlain(source.url);
       const extracted = extractBlocks(got.html, { url: got.finalUrl, root: source.root, ignore: source.ignore });
       if (looksBlocked(got.html, extracted.blocks)) throw new FetchError('the site showed a bot check instead of the page', { blocked: true });
+      if (looksBroken(got.html)) throw new FetchError('the page loaded but its listings failed to load');
       if (extracted.blocks.length === 0) throw new FetchError('the page had no readable text');
       return extracted;
     });

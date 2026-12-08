@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { extractBlocks, looksBlocked } from '../src/extract.js';
+import { extractBlocks, looksBlocked, looksBroken } from '../src/extract.js';
 import { findNew, makeListing, REDESIGN_MIN_NEW } from '../src/detect.js';
 import { tagListing } from '../src/tags.js';
 import { loadSources } from '../src/sources.js';
@@ -85,4 +85,26 @@ test('sources.yaml is valid', () => {
   const s = loadSources(new URL('../sources.yaml', import.meta.url).pathname);
   assert.ok(s.length >= 30);
   assert.ok(s.filter((x) => x.js).every((x) => x.url.startsWith('https://')));
+});
+
+test('empty and error states of listing widgets are never listings', () => {
+  const ok = '<main><h1>Listings</h1><p>12 Elm St, 1 BR $1,400</p></main>';
+  const empty = '<main><h1>Listings</h1><p>No results found</p><p>No units available at this time.</p></main>';
+  assert.equal(findNew(blocksOf(empty), seenFrom(ok)).groups.length, 0);
+  const broken = '<main><h1>Error Loading Listings</h1><p>Please try again later.</p></main>';
+  assert.equal(looksBroken(broken), true);
+  assert.equal(looksBroken(fixture('cards-v1.html')), false);
+});
+
+test('a building moving into the "current vacancies" section is new', () => {
+  const card = (n) => `<div><h3>${n}</h3><p>Unit types: 1-Bedroom</p></div>`;
+  const page = (open, full) => `<main><h1>Affordable</h1><div><h2>Current Vacancies</h2></div>${open.map(card).join('')}<div><h2>No Current Vacancies</h2></div>${full.map(card).join('')}</main>`;
+  const before = page(['Atlantic'], ['Crossroads Plaza', 'OHM']);
+  const after = page(['Atlantic', 'Crossroads Plaza'], ['OHM']);
+  const g = findNew(blocksOf(after), seenFrom(before)).groups;
+  assert.deepEqual(g.map((x) => x.title), ['Crossroads Plaza']);
+  // Moving back out of vacancies is a removal there: no alert.
+  const seen = seenFrom(before);
+  for (const fp of findNew(blocksOf(after), seen).fingerprints) seen.add(fp);
+  assert.equal(findNew(blocksOf(before), seen).groups.length, 0);
 });
