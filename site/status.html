@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sites we check · NYC Re-Rentals</title>
+  <meta name="description" content="Every management company re-rental page we check each hour, and whether it was reachable.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b5d3b'/><path d='M7 17l9-8 9 8v8h-6v-6h-6v6H7z' fill='white'/></svg>">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="./">NYC Re-Rentals</a>
+      <nav aria-label="Main">
+        <a href="./#feed">Latest</a>
+        <a href="./#alerts">Get alerts</a>
+        <a href="./#about">How it works</a>
+        <a href="status.html" aria-current="page">Sites we check</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap status-page">
+    <h1>Sites we check</h1>
+    <p class="status-sum" data-sum>Loading…</p>
+
+    <section class="manual" data-manual hidden>
+      <h2>Check these by hand</h2>
+      <p>These sites block automated checks or need a person to look, so new listings there won't show up in the feed or in emails.</p>
+      <ul data-manual-list></ul>
+    </section>
+
+    <table class="srcs">
+      <thead><tr><th>Site</th><th>Status</th><th>Last new listing</th></tr></thead>
+      <tbody data-rows></tbody>
+    </table>
+  </main>
+
+  <footer class="foot"><div class="wrap"><p>We load each page once an hour, like a person visiting. Run a site listed here and want it removed, or know a re-rental page we're missing? Open an issue on the project's GitHub page.</p></div></footer>
+
+  <script>
+  (async () => {
+    const ago = (iso) => {
+      if (!iso) return 'never';
+      const m = Math.round((Date.now() - Date.parse(iso)) / 60000);
+      if (m < 60) return m < 1 ? 'just now' : `${m} min ago`;
+      const h = Math.round(m / 60);
+      if (h < 48) return `${h} hour${h > 1 ? 's' : ''} ago`;
+      return `${Math.round(h / 24)} days ago`;
+    };
+    const el = (tag, props = {}, ...kids) => {
+      const n = Object.assign(document.createElement(tag), props);
+      n.append(...kids);
+      return n;
+    };
+    const LABEL = { ok: 'Checked', down: 'Unreachable', blocked: 'Blocks us', manual: 'Check by hand' };
+    let status;
+    try {
+      const r = await fetch(`data/status.json?t=${Math.floor(Date.now() / 60000)}`, { cache: 'no-store' });
+      status = await r.json();
+    } catch {
+      document.querySelector('[data-sum]').textContent = 'Couldn’t load the status. Refresh to try again.';
+      return;
+    }
+    const rows = Object.entries(status.sources || {}).sort((a, b) => a[1].name.localeCompare(b[1].name));
+    const ok = rows.filter(([, s]) => s.state === 'ok').length;
+    document.querySelector('[data-sum]').textContent = `Last check ${ago(status.generated_at)}: ${ok} of ${rows.length} sites read OK. We check again every hour.`;
+
+    const manual = rows.filter(([, s]) => s.state === 'manual' || s.state === 'blocked' || (s.state === 'down' && s.failures >= 24));
+    if (manual.length) {
+      document.querySelector('[data-manual]').hidden = false;
+      document.querySelector('[data-manual-list]').append(...manual.map(([, s]) =>
+        el('li', {}, el('a', { href: s.url, target: '_blank', rel: 'noopener', textContent: s.name }), s.state === 'down' ? ' (unreachable for a day or more)' : '')));
+    }
+
+    document.querySelector('[data-rows]').append(...rows.map(([, s]) => {
+      const detail = s.state === 'down' || s.state === 'blocked'
+        ? `${s.error || ''}${s.down_since ? ` · since ${ago(s.down_since)}` : ''}${s.last_ok_at ? ` · last read OK ${ago(s.last_ok_at)}` : ''}`
+        : s.state === 'ok' ? `${ago(s.checked_at)}${s.notice ? ` · ${s.notice}` : ''}` : s.note || '';
+      return el('tr', {},
+        el('td', {}, el('a', { href: s.url, target: '_blank', rel: 'noopener', textContent: s.name })),
+        el('td', {}, el('span', { className: `badge ${s.state}`, textContent: LABEL[s.state] || s.state }), el('div', { className: 'detail', textContent: detail })),
+        el('td', { className: 'detail', textContent: ago(s.last_new_at) }));
+    }));
+  })();
+  </script>
+</body>
+</html>

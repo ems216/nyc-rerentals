@@ -1,0 +1,165 @@
+# Pages the hourly checker watches.
+#
+# To add a site, copy an entry and change it. Fields:
+#   id        short unique name, letters/numbers/dashes. Never change it once set:
+#             it is how the checker remembers what it has already seen.
+#   name      what visitors see
+#   url       the page to watch
+#   js        true if the listings only appear after JavaScript runs
+#             (fetched with a headless browser instead of a plain request)
+#   manual    true to skip checking and list it under "Check by hand"
+#   borough   optional: Bronx, Brooklyn, Manhattan, Queens or Staten Island,
+#             when every listing on the page is in one borough
+#   root      optional CSS selector for the part of the page with the listings
+#             (default: the <main> element if there is one, else the whole page)
+#   ignore    optional list of regular expressions; text blocks that match are
+#             never treated as listings (e.g. a "last updated" line)
+#   note      optional note shown on the status page
+#
+# Test one site without saving anything:
+#   npm run check -- --only clinton --dry-run --show-blocks
+
+sources:
+  - id: acj
+    name: ACJ International Realty
+    url: https://www.acjinternationalrealty.com/affordable-re-rentals
+
+  - id: afny
+    name: AFNY
+    url: https://afny.org/re-rentals
+    js: true
+
+  - id: bronxpro
+    name: Bronx Pro Group
+    url: https://bronxprogroup.com/apartments
+    borough: Bronx
+
+  - id: cgmr
+    name: CGMR Compliance
+    url: https://cgmrcompliance.com/housing-opportunities-1
+
+  - id: clinton
+    name: Clinton Management
+    url: https://www.clintonmanagement.com/availabilities/affordable/
+
+  - id: fifthave
+    name: Fifth Avenue Committee
+    url: https://fifthave.org/re-rental-availabilities/
+    borough: Brooklyn
+
+  - id: housingpartnership
+    name: Housing Partnership
+    url: https://www.housingpartnership.com/services/current-vacancies
+
+  - id: iaffordny
+    name: iAffordNY
+    url: https://iaffordny.com/re-rentals
+    js: true
+
+  - id: ihr
+    name: IHR Re-Rentals
+    url: https://ihrerentals.com/
+
+  - id: kgupright
+    name: KG Upright
+    url: https://kgupright.com/current-vacancies
+
+  - id: langsam
+    name: Langsam Property Services
+    url: https://www.langsampropertyservices.com/affordable-rental-opportunities
+    borough: Bronx
+
+  - id: larris
+    name: Larris Marketing
+    url: https://larrismarketing.com/re-rentals
+
+  - id: mgny
+    name: MGNY Consulting
+    url: https://mgnyconsulting.com/listings/
+
+  - id: mhany
+    name: Mutual Housing Association of NY
+    url: https://www.mutualhousingny.org/affordable-re-rental-units
+
+  - id: mickigarcia
+    name: Micki Garcia Realty
+    url: https://www.mickigarciarealty.com/
+
+  - id: mns
+    name: MNS
+    url: https://www.mns.com/affordable_units
+
+  - id: pronto
+    name: Pronto Housing
+    url: https://prontohousingrentals.com/listings
+    js: true
+
+  - id: ahg
+    name: AHG Leasing
+    url: https://ahgleasing.com/
+
+  - id: reside
+    name: Reside New York
+    url: https://residenewyork.com/property-status/open-market/
+    note: Has blocked automated requests before. If it shows as blocked, check it by hand.
+
+  - id: riseboro-woodlawn
+    name: RiseBoro – Woodlawn Senior Living
+    url: https://riseboro.org/housing/woodlawn-senior-living/
+    borough: Bronx
+
+  - id: settlement
+    name: Settlement Housing Fund
+    url: https://www.settlementhousingfund.org/find-housing/
+
+  - id: sjp
+    name: SJP
+    url: https://www.sjpny.com/affordable-rerentals
+
+  - id: sois
+    name: SOIS Real Estate Consulting
+    url: https://soisrealestateconsulting.com/current-projects-1
+
+  - id: spring
+    name: Spring Management
+    url: https://springmanagement.net/apartments-for-rent/
+
+  - id: stnicks
+    name: St. Nicks Alliance
+    url: https://stnicksalliance.org/get-help-affordable-housing/
+    borough: Brooklyn
+
+  - id: east-village-homes
+    name: East Village Homes
+    url: https://east-village-homes-owner-llc.rentcafewebsite.com/floorplans.aspx
+    borough: Manhattan
+
+  - id: sterling23
+    name: Sterling
+    url: https://www.sterling23.com/?page=affordable
+
+  - id: affordablelivingnyc
+    name: Affordable Living NYC
+    url: https://sites.google.com/affordablelivingnyc.com/hpd/home
+
+  - id: taxace
+    name: Taxace NY
+    url: https://www.taxaceny.com/projects-8
+
+  - id: tfc
+    name: TF Cornerstone
+    url: https://tfc.com/about/affordable-re-rentals
+    js: true
+
+  - id: thebridge
+    name: The Bridge
+    url: https://www.thebridgeny.org/news-and-media
+
+  - id: wavecrest
+    name: Wavecrest Rentals
+    url: https://wavecrestrentals.com/section.php?id=1
+
+  - id: yournh
+    name: Your Neighborhood Housing
+    url: https://yourneighborhoodhousing.com/
+    js: true

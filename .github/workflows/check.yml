@@ -1,0 +1,87 @@
+name: Hourly check
+
+on:
+  schedule:
+    - cron: "7 * * * *" # every hour, a few minutes past (GitHub runs :00 jobs late)
+  workflow_dispatch: # "Run workflow" button
+  push:
+    branches: [main] # code or site changes: rebuild the site, don't check
+
+permissions:
+  contents: write # save data to the "data" branch
+  pages: write
+  id-token: write
+
+concurrency:
+  group: hourly-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DATA_DIR: data
+      SITE_URL: ${{ vars.SITE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # State (seen listings, feed, status) lives on its own "data" branch so
+      # hourly saves don't clutter the code history.
+      - name: Get saved data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git clone --quiet --depth 1 --branch data "$remote" data
+          else
+            mkdir data && git -C data init --quiet -b data && git -C data remote add origin "$remote"
+          fi
+
+      - name: Install browser for JavaScript sites
+        if: github.event_name != 'push'
+        run: npx playwright install --with-deps chromium
+
+      - name: Check sites
+        if: github.event_name != 'push'
+        run: npm run check
+
+      - name: Email subscribers
+        if: github.event_name != 'push'
+        env:
+          API_BASE: ${{ vars.API_BASE }}
+          NOTIFY_SECRET: ${{ secrets.NOTIFY_SECRET }}
+        run: npm run notify
+
+      - name: Save data
+        if: ${{ !cancelled() && github.event_name != 'push' }}
+        run: |
+          cd data
+          git config user.name "re-rentals-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit --quiet -m "Check $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push --quiet origin data
+
+      - name: Build site
+        if: ${{ !cancelled() }}
+        env:
+          API_BASE: ${{ vars.API_BASE }}
+        run: npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ !cancelled() }}
+        with:
+          path: dist
+
+      - uses: actions/deploy-pages@v4
+        if: ${{ !cancelled() }}

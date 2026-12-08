@@ -1,0 +1,20 @@
+{
+  "name": "nyc-rerentals",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hourly watcher and feed for NYC affordable re-rentals",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node src/check.js",
+    "notify": "node src/notify.js",
+    "build": "node src/build-site.js",
+    "serve": "npm run build && npx --yes serve dist",
+    "test": "node --test \"test/*.test.js\" \"worker/test/*.test.js\""
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "playwright": "1.63.0",
+    "yaml": "^2.6.0"
+  }
+}

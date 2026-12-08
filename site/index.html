@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NYC Affordable Re-Rentals: new listings every hour, no lottery</title>
+  <meta name="description" content="Affordable apartments in HPD, HDC and Housing Connect buildings, re-rented directly by management companies. Checked every hour. Free email alerts.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b5d3b'/><path d='M7 17l9-8 9 8v8h-6v-6h-6v6H7z' fill='white'/></svg>">
+  <script src="config.js"></script>
+</head>
+<body>
+  <a class="skip" href="#feed">Skip to listings</a>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="./">NYC Re-Rentals</a>
+      <nav aria-label="Main">
+        <a href="#feed">Latest</a>
+        <a href="#alerts">Get alerts</a>
+        <a href="#about">How it works</a>
+        <a href="status.html">Sites we check</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Affordable apartments, <span class="nowrap">no lottery.</span></h1>
+        <p class="lede">When an apartment in an affordable (HPD, HDC or Housing Connect) building opens up again, the management company often re-rents it directly. These <strong>re-rentals</strong> are posted on dozens of small websites and go fast. We check <span data-source-count>them</span> every hour and list anything new right here.</p>
+
+        <form id="alerts" class="signup" novalidate>
+          <label for="email">Get an email when new re-rentals are posted</label>
+          <div class="signup-row">
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required>
+            <!-- Leave empty: helps keep bots out. -->
+            <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button type="submit">Email me</button>
+          </div>
+          <p class="fine">At most one email an hour, only when something is new. Unsubscribe with one click.</p>
+          <p class="signup-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="feed" class="wrap feed" aria-labelledby="feed-h">
+      <div class="feed-head">
+        <h2 id="feed-h">Latest re-rentals</h2>
+        <p class="checked" data-checked></p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter listings">
+        <label>Borough
+          <select data-filter="borough">
+            <option value="">All boroughs</option>
+            <option>Bronx</option><option>Brooklyn</option><option>Manhattan</option><option>Queens</option><option>Staten Island</option>
+          </select>
+        </label>
+        <label>Size
+          <select data-filter="size">
+            <option value="">Any size</option>
+            <option value="0">Studio</option><option value="1">1 bedroom</option><option value="2">2 bedrooms</option><option value="3">3+ bedrooms</option>
+          </select>
+        </label>
+        <label>Posted by
+          <select data-filter="source"><option value="">All sites</option></select>
+        </label>
+        <button type="button" class="link-btn" data-clear hidden>Clear filters</button>
+      </div>
+      <p class="filter-note">Borough and size come from the listing text, so a listing that doesn't say is only shown under "All".</p>
+
+      <ol class="cards" data-cards aria-live="polite"></ol>
+      <p class="empty" data-empty hidden></p>
+      <button type="button" class="more" data-more hidden>Show more</button>
+    </section>
+
+    <section id="about" class="about">
+      <div class="wrap">
+        <h2>How it works</h2>
+        <div class="faq">
+          <details open>
+            <summary>What is a re-rental?</summary>
+            <p>Many buildings have apartments set aside at below-market rents through New York City programs (HPD, HDC, Housing Connect). The first tenants are picked by lottery. When one of those apartments opens up later, the building's management or marketing company usually fills it directly, without a new lottery. That's a re-rental. Rents and income limits follow the same program rules as the original lottery.</p>
+          </details>
+          <details>
+            <summary>How do I apply?</summary>
+            <p>Open the listing and follow the instructions on the management company's site: usually an application form, an email, or a phone call. Units are often offered in the order people apply, so apply quickly and have your documents ready (ID, recent pay stubs or benefit letters, tax returns, bank statements).</p>
+          </details>
+          <details>
+            <summary>Do I qualify?</summary>
+            <p>Each listing has a household income range and household size rules, and sometimes other requirements (for example, a senior building). These come from the original lottery. Check the listing for exact numbers before you apply.</p>
+          </details>
+          <details>
+            <summary>Who runs this site?</summary>
+            <p>An independent volunteer project, not the City of New York, HPD, HDC or any management company. We only copy what each company posts publicly and link to it. Always confirm details with the company. <strong>Never pay anyone to "hold" or "guarantee" an affordable apartment</strong>; if someone asks, it may be a scam.</p>
+          </details>
+          <details>
+            <summary>How fresh is this?</summary>
+            <p>Every hour we check each company's re-rental page and post anything that wasn't there before. A listing shows up here (and in your email) with the time we first saw it. A site we can't reach is marked on the <a href="status.html">status page</a>; a few sites block automated checks, so those are listed there for you to check by hand.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>Not affiliated with NYC HPD, HDC or Housing Connect. Information comes from each management company's own website. <a href="status.html">Sites we check</a></p>
+    </div>
+  </footer>
+
+  <template id="card">
+    <li class="card">
+      <div class="card-meta"><span class="src"></span><span class="when"></span></div>
+      <h3 class="title"></h3>
+      <ul class="chips"></ul>
+      <p class="text"></p>
+      <button type="button" class="link-btn expand" hidden>Show all</button>
+      <div class="actions"><a class="btn" target="_blank" rel="noopener">Open listing</a></div>
+    </li>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

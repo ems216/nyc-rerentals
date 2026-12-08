@@ -1,0 +1,20 @@
+# Email backend: sign-up, confirm, unsubscribe and the hourly alert send.
+# Setup steps are in the README ("Email alerts").
+name = "nyc-rerentals-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+# The public website (for links and CORS), no trailing slash.
+SITE_URL = "https://YOUR-USERNAME.github.io/nyc-rerentals"
+# Sender; the domain must be verified in Resend.
+MAIL_FROM = "NYC Re-Rentals <alerts@example.org>"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "rerentals"
+database_id = "REPLACE-WITH-ID-FROM-wrangler-d1-create"
+
+# Secrets (set with `npx wrangler secret put NAME`, never in this file):
+#   RESEND_API_KEY   API key from resend.com
+#   NOTIFY_SECRET    long random string; the same value goes in the GitHub repo secret
