@@ -83,5 +83,15 @@ jobs:
         with:
           path: dist
 
-      - uses: actions/deploy-pages@v5
-        if: ${{ !cancelled() }}
+  # Publishing is its own job (GitHub's recommended setup): it starts once the
+  # site package above is fully uploaded.
+  deploy:
+    needs: check
+    if: ${{ !cancelled() && needs.check.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
