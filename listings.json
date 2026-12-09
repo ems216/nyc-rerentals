@@ -1,5 +1,42 @@
 [
  {
+  "id": "174be2c5a835",
+  "source_id": "mgny",
+  "source_name": "MGNY Consulting",
+  "source_url": "https://mgnyconsulting.com/listings/",
+  "found_at": "2026-12-09T13:36:54.170Z",
+  "title": "319-321 West 38th Street Apartments",
+  "text": "319 W 38th St, New York, NY 10018",
+  "links": [
+   {
+    "text": "319-321 West 38th Street Apartments 319 W 38th St, New York, NY 10018 $65,418 - $251,955 9 Units",
+    "url": "https://mgnyconsulting.com/listing/319-321-west-38th-street-apartments/"
+   }
+  ],
+  "tags": {
+   "boroughs": [
+    "Manhattan"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "da32901266dd",
+  "source_id": "mgny",
+  "source_name": "MGNY Consulting",
+  "source_url": "https://mgnyconsulting.com/listings/",
+  "found_at": "2026-12-09T13:36:54.170Z",
+  "title": "$65,418 - $251,955",
+  "text": "",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "175d707af305",
   "source_id": "mgny",
   "source_name": "MGNY Consulting",
