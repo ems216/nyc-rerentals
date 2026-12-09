@@ -1,5 +1,61 @@
 [
  {
+  "id": "db9ee315f589",
+  "source_id": "mgny",
+  "source_name": "MGNY Consulting",
+  "source_url": "https://mgnyconsulting.com/listings/",
+  "found_at": "2026-12-09T15:43:21.628Z",
+  "title": "485 East 28th Street",
+  "text": "485 East 28th Street, Brooklyn, NY 11210",
+  "links": [
+   {
+    "text": "485 East 28th Street 485 East 28th Street, Brooklyn, NY 11210 $78,537 - $198,510 1 Unit",
+    "url": "https://mgnyconsulting.com/listing/485-east-28th-street/"
+   }
+  ],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "cd44df2346e0",
+  "source_id": "mgny",
+  "source_name": "MGNY Consulting",
+  "source_url": "https://mgnyconsulting.com/listings/",
+  "found_at": "2026-12-09T15:43:21.628Z",
+  "title": "$78,537 - $198,510",
+  "text": "",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "d2ea771885b3",
+  "source_id": "tfc",
+  "source_name": "TF Cornerstone",
+  "source_url": "https://tfc.com/about/affordable-re-rentals",
+  "found_at": "2026-12-09T15:43:21.628Z",
+  "title": "50% Area Median Income (AMI) Units",
+  "text": "1 Bed | $911.70 | SR – Senior, MI – Mobility | 1 Person | $34,962 - $59,400",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    1
+   ],
+   "rents": [
+    911
+   ]
+  }
+ },
+ {
   "id": "174be2c5a835",
   "source_id": "mgny",
   "source_name": "MGNY Consulting",
