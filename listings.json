@@ -1,5 +1,42 @@
 [
  {
+  "id": "6b7d442e286d",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-10T22:21:00.863Z",
+  "title": null,
+  "text": "1058 Walton Ave. Unit 3C",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "a01e40c2dc5a",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-10T22:21:00.863Z",
+  "title": "Rent $2,835",
+  "text": "Apply",
+  "links": [
+   {
+    "text": "Apply",
+    "url": "https://forms.clickup.com/14203750/f/dhev6-30453/B1KXEC6P0RQA9O5ATN"
+   }
+  ],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2835
+   ]
+  }
+ },
+ {
   "id": "abfc2360728e",
   "source_id": "pronto",
   "source_name": "Pronto Housing",
