@@ -1,5 +1,27 @@
 [
  {
+  "id": "5edd7ac60dc8",
+  "source_id": "mns",
+  "source_name": "MNS",
+  "source_url": "https://www.mns.com/affordable_units",
+  "found_at": "2026-12-10T16:43:27.089Z",
+  "title": "Availability",
+  "text": "75 Dupont ST | 313 | • | 0 | 1 | $3,423",
+  "links": [
+   {
+    "text": "75 Dupont ST",
+    "url": "https://www.mns.com/details/241102/rental/greenpoint/brooklyn"
+   }
+  ],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    3423
+   ]
+  }
+ },
+ {
   "id": "6173155d0527",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
