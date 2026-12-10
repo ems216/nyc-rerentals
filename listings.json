@@ -1,5 +1,37 @@
 [
  {
+  "id": "6173155d0527",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-10T00:06:37.593Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $3,661.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    3661
+   ]
+  }
+ },
+ {
+  "id": "8dfba18b714d",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-10T00:06:37.593Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $131,142.86 -$154,440.00\n2 PEOPLE $131,142.86 -$176,410.00\n3 PEOPLE $131,142.86 -$198,510.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "db9ee315f589",
   "source_id": "mgny",
   "source_name": "MGNY Consulting",
