@@ -1,5 +1,148 @@
 [
  {
+  "id": "abfc2360728e",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-10T18:29:07.763Z",
+  "title": null,
+  "text": "Brooklyn Tower",
+  "links": [],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "0e847a0d7216",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-10T18:29:07.763Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $3,072.62",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    3072
+   ]
+  }
+ },
+ {
+  "id": "bdbf7e2754e4",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-10T18:29:07.763Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "2 PERSON $$114,192.69 -$154,440.00\n3 PERSON $114,192.69 $154,440.00\n4 PEOPLE $114,192.69 -$176,410.00\n5 PEOPLE $114,192.69 -$176,410.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "4a3f4a2758f8",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-10T18:29:07.763Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "668 Bushwick Ave.",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "daaed0571959",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-10T18:29:07.763Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $2,315.93",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2315
+   ]
+  }
+ },
+ {
+  "id": "06d7b35bba57",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-10T18:29:07.763Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $85,986.17 -$154,440.00\n2 PEOPLE $85,986.17 -$176,410.00\n3 PEOPLE $85,986.17 -$198,510.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "58da38b660ea",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-10T18:29:07.763Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "160 Clarkson ave.",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "73025e40e845",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-10T18:29:07.763Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $2,293.60",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2293
+   ]
+  }
+ },
+ {
+  "id": "c067dc7c720a",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-10T18:29:07.763Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $84,260.57 -$154,440.00\n2 PEOPLE $84,260.57 -$176,410.00\n3 PEOPLE $84,260.57 -$198,510.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "5edd7ac60dc8",
   "source_id": "mns",
   "source_name": "MNS",
