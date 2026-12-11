@@ -1,5 +1,86 @@
 [
  {
+  "id": "09a05c4c943d",
+  "source_id": "fifthave",
+  "source_name": "Fifth Avenue Committee",
+  "source_url": "https://fifthave.org/re-rental-availabilities/",
+  "found_at": "2026-12-11T18:26:17.872Z",
+  "title": null,
+  "text": "Please wait while your request is being verified...",
+  "links": [],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "95f9ea8d73a8",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-11T18:26:17.872Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "38-27 32nd St.\nQueens , NY",
+  "links": [],
+  "tags": {
+   "boroughs": [
+    "Queens"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "8b2428d8ac63",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-11T18:26:17.872Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $1,931.25",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    1931
+   ]
+  }
+ },
+ {
+  "id": "94bdd26136ee",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-11T18:26:17.872Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $71,837.14 -$95,040.00\n2 PEOPLE $71,837.14 -$108,560.00\n3 PEOPLE $71,837.14 -$122,160.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "9c8b0746a27b",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-11T18:26:17.872Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "597 Grand Ave.",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "6b7d442e286d",
   "source_id": "taxace",
   "source_name": "Taxace NY",
