@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-12T12:12:03.576Z",
- "run_seconds": 30,
+ "generated_at": "2026-12-12T14:30:13.658Z",
+ "run_seconds": 31,
  "sources": {
   "acj": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -16,8 +16,8 @@
    "note": "In Dec 2026 this address redirected to the homepage; the page may have moved."
   },
   "afny": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -29,8 +29,8 @@
    "note": null
   },
   "bronxpro": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -42,8 +42,8 @@
    "note": null
   },
   "cgmr": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -55,8 +55,8 @@
    "note": null
   },
   "clinton": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -68,21 +68,21 @@
    "note": null
   },
   "fifthave": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": "2026-12-11T18:26:17.872Z",
    "failures": 0,
    "error": null,
-   "notice": null,
+   "notice": "The page has much less on it than usual (1 blocks, was 82).",
    "state": "ok",
-   "blocks": 82,
+   "blocks": 1,
    "name": "Fifth Avenue Committee",
    "url": "https://fifthave.org/re-rental-availabilities/",
    "note": null
   },
   "housingpartnership": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -94,8 +94,8 @@
    "note": null
   },
   "iaffordny": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -107,8 +107,8 @@
    "note": null
   },
   "ihr": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -120,8 +120,8 @@
    "note": "The homepage shows few unit details; listings may be posted elsewhere on the site."
   },
   "kgupright": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -133,8 +133,8 @@
    "note": null
   },
   "langsam": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -146,8 +146,8 @@
    "note": null
   },
   "larris": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -159,8 +159,8 @@
    "note": null
   },
   "mgny": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": "2026-12-09T15:43:21.628Z",
    "failures": 0,
    "error": null,
@@ -172,8 +172,8 @@
    "note": null
   },
   "mhany": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -185,8 +185,8 @@
    "note": null
   },
   "mickigarcia": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -198,8 +198,8 @@
    "note": null
   },
   "mns": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": "2026-12-10T16:43:27.089Z",
    "failures": 0,
    "error": null,
@@ -211,8 +211,8 @@
    "note": null
   },
   "pronto": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": "2026-12-10T18:29:07.763Z",
    "failures": 0,
    "error": null,
@@ -224,23 +224,24 @@
    "note": null
   },
   "ahg": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
    "last_ok_at": "2026-12-12T12:12:03.576Z",
    "last_new_at": null,
-   "failures": 0,
-   "error": null,
+   "failures": 1,
+   "error": "could not connect (ETIMEDOUT) (tried 3×)",
    "notice": null,
-   "state": "ok",
+   "state": "down",
+   "down_since": "2026-12-12T14:30:13.658Z",
    "blocks": 4,
    "name": "AHG Leasing",
    "url": "https://ahgleasing.com/",
    "note": null
   },
   "reside": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
    "last_ok_at": null,
    "last_new_at": null,
-   "failures": 50,
+   "failures": 51,
    "error": "HTTP 403 (tried 3×)",
    "notice": null,
    "state": "blocked",
@@ -251,8 +252,8 @@
    "note": "Has blocked automated requests before. If it shows as blocked, check it by hand."
   },
   "riseboro-woodlawn": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -264,8 +265,8 @@
    "note": null
   },
   "settlement": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -277,8 +278,8 @@
    "note": null
   },
   "sjp": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -290,8 +291,8 @@
    "note": null
   },
   "sois": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -303,8 +304,8 @@
    "note": null
   },
   "spring": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -316,8 +317,8 @@
    "note": null
   },
   "stnicks": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -329,8 +330,8 @@
    "note": null
   },
   "east-village-homes": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -342,10 +343,10 @@
    "note": null
   },
   "sterling23": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
    "last_ok_at": null,
    "last_new_at": null,
-   "failures": 50,
+   "failures": 51,
    "error": "HTTP 403 (tried 3×)",
    "notice": null,
    "state": "blocked",
@@ -356,8 +357,8 @@
    "note": null
   },
   "affordablelivingnyc": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": "2026-12-11T18:26:17.872Z",
    "failures": 0,
    "error": null,
@@ -369,8 +370,8 @@
    "note": null
   },
   "taxace": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": "2026-12-10T22:21:00.863Z",
    "failures": 0,
    "error": null,
@@ -382,8 +383,8 @@
    "note": null
   },
   "tfc": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": "2026-12-09T15:43:21.628Z",
    "failures": 0,
    "error": null,
@@ -395,8 +396,8 @@
    "note": null
   },
   "thebridge": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -408,8 +409,8 @@
    "note": null
   },
   "wavecrest": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
@@ -421,8 +422,8 @@
    "note": null
   },
   "yournh": {
-   "checked_at": "2026-12-12T12:12:03.576Z",
-   "last_ok_at": "2026-12-12T12:12:03.576Z",
+   "checked_at": "2026-12-12T14:30:13.658Z",
+   "last_ok_at": "2026-12-12T14:30:13.658Z",
    "last_new_at": null,
    "failures": 0,
    "error": null,
