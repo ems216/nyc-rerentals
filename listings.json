@@ -1,5 +1,75 @@
 [
  {
+  "id": "94f3ceabfed3",
+  "source_id": "housingpartnership",
+  "source_name": "Housing Partnership",
+  "source_url": "https://www.housingpartnership.com/services/current-vacancies",
+  "found_at": "2026-12-13T00:05:28.035Z",
+  "title": null,
+  "text": "2 Active Listings Rental 0Homeownership 2 No Vacancies 10",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "c7f4aae953e4",
+  "source_id": "housingpartnership",
+  "source_name": "Housing Partnership",
+  "source_url": "https://www.housingpartnership.com/services/current-vacancies",
+  "found_at": "2026-12-13T00:05:28.035Z",
+  "title": "Active Listings",
+  "text": "Active·Homeownership",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "cd41eebd8da4",
+  "source_id": "housingpartnership",
+  "source_name": "Housing Partnership",
+  "source_url": "https://www.housingpartnership.com/services/current-vacancies",
+  "found_at": "2026-12-13T00:05:28.035Z",
+  "title": "Frequently Asked Questions",
+  "text": "Ask a question about vacancies",
+  "links": [
+   {
+    "text": "Ask a question about vacancies",
+    "url": "https://www.housingpartnership.com/contact?program=vacancy"
+   }
+  ],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "a9e11f25c5dc",
+  "source_id": "housingpartnership",
+  "source_name": "Housing Partnership",
+  "source_url": "https://www.housingpartnership.com/services/current-vacancies",
+  "found_at": "2026-12-13T00:05:28.035Z",
+  "title": null,
+  "text": "What are current housing vacancies at NYC Housing Partnership?\nActive listings can include apartments for rent and homes for purchase. Check each listing for the property type, income requirements, costs, and application instructions. Properties with no current vacancies are listed separately.\nHow do I apply for an affordable housing vacancy?\nFollow the instructions on the active listing. For help, call NYC Housing Partnership at (646) 217-3387. We log direct applications in the order we receive them. We contact applicants who appear to qualify to verify household size, identity, and income.\nWhat does AMI mean for affordable housing?\nAMI stands for Area Median Income. The U.S. Department of Housing and Urban Development (HUD) sets it each year. In 2026, 80% of AMI for a one-person household in the New York City area is $95,040 per year. Each listing has its own income requirements. NYC HPD 2026 Area Median Income chart\nDo I need Section 8 to apply for these vacancies?\nNo, Section 8 is not required. Eligibility depends on household size and income. For rentals, applicants with Section 8 vouchers or other qualifying rental subsidies may have minimum income requirements waived.",
+  "links": [
+   {
+    "text": "NYC HPD 2026 Area Median Income chart",
+    "url": "https://www.nyc.gov/site/hpd/services-and-information/area-median-income.page"
+   }
+  ],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "09a05c4c943d",
   "source_id": "fifthave",
   "source_name": "Fifth Avenue Committee",
