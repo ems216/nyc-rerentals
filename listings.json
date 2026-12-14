@@ -1,5 +1,195 @@
 [
  {
+  "id": "a6c19188ace4",
+  "source_id": "fifthave",
+  "source_name": "Fifth Avenue Committee",
+  "source_url": "https://fifthave.org/re-rental-availabilities/",
+  "found_at": "2026-12-14T16:52:12.811Z",
+  "title": "Current Units Available for Re-Rental",
+  "text": "3Eleven-at-601-West-29th-Street-Courtesy-of-Douglaston-Development",
+  "links": [],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "f802b01a8d44",
+  "source_id": "fifthave",
+  "source_name": "Fifth Avenue Committee",
+  "source_url": "https://fifthave.org/re-rental-availabilities/",
+  "found_at": "2026-12-14T16:52:12.811Z",
+  "title": "Unit 2121",
+  "text": "Unit Size: Studio\nHousehold Size: 1-2 people\nAMI: 60%\nRent: $1,124\nMin Income: $41,862.51\nMax Income: $81,420",
+  "links": [],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [
+    0
+   ],
+   "rents": [
+    1124
+   ]
+  }
+ },
+ {
+  "id": "bf0c84137849",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-14T16:52:12.811Z",
+  "title": null,
+  "text": "3 offerings · 8 units available",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "83354ead1ef7",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-14T16:52:12.811Z",
+  "title": null,
+  "text": "$2,630.00–$2,788.80/mo\n4 units available",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2630,
+    2788
+   ]
+  }
+ },
+ {
+  "id": "ec621a6376d6",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-14T16:52:12.811Z",
+  "title": null,
+  "text": "$2,811.00/mo\n2 units available",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2811
+   ]
+  }
+ },
+ {
+  "id": "59b90591f241",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-14T16:52:12.811Z",
+  "title": null,
+  "text": "1 | $90,172 | $154,440",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "186ec333b386",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-14T16:52:12.811Z",
+  "title": null,
+  "text": "2 | $90,172 | $176,410",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "136d6fdf8b05",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-14T16:52:12.811Z",
+  "title": null,
+  "text": "3 | $96,378 | $198,510",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "77c1b26fdbc6",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-14T16:52:12.811Z",
+  "title": null,
+  "text": "4 | $115,200 | $220,480",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "4d93bfc5451e",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-14T16:52:12.811Z",
+  "title": null,
+  "text": "5 | $125,486 | $238,160\n2 bed · 130% AMI\n$3,360.00–$3,460.80/mo",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    2
+   ],
+   "rents": [
+    3360,
+    3460
+   ]
+  }
+ },
+ {
+  "id": "2482887b38b8",
+  "source_id": "ahg",
+  "source_name": "AHG Leasing",
+  "source_url": "https://ahgleasing.com/",
+  "found_at": "2026-12-14T16:52:12.811Z",
+  "title": null,
+  "text": "Welcome to the Affordable Housing Group. We are currently accepting applications to fill moderate income vacancies and create a waiting list on a first come, first served basis for Tribeca Park. Clicking on the building name and address below will take you to the full advertisement.\nMODERATE INCOME VACANCIES AND WAITING LIST\nTribeca Park at 400 Chambers Street, New York, NY 10282\nAdditionally, we have a low income housing opportunity for households containing at least one member with either a mobility impairment and/or a visual or hearing impairment. Clicking on the building name and address below will take you to the full advertisement.",
+  "links": [
+   {
+    "text": "Tribeca Park at 400 Chambers Street, New York, NY 10282",
+    "url": "https://www.ahgleasing.com/tpwebad1214.pdf"
+   }
+  ],
+  "tags": {
+   "boroughs": [
+    "Manhattan"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "94f3ceabfed3",
   "source_id": "housingpartnership",
   "source_name": "Housing Partnership",
