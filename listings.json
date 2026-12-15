@@ -1,5 +1,43 @@
 [
  {
+  "id": "599ca5da8f40",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-15T19:26:00.521Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "733 Lincoln Place Apartments",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "250da37fa9d4",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-15T19:26:00.521Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "INCOME GUIDELINES - 2 BED $4,518\n2 people $162,446 - $176,410\n3 people $162,446 - $198,510\n4 people $162,446 - $220,480\n5 People $162,446 - $238,160\nINCOME GUIDELINES - 1 BED $3,784\n1 person $135,360 - $154,440\n2 people $135,360 - $176,410\n3 people $135,360 - $198,510\nINCOME GUIDELINES - Studio $3,543\n1 person $126,412 - $154,440\n2 people $126,412 - $176,410\nFeel free to reach out with any questions! 733Lincoln@taxsolute.com.",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    0,
+    1,
+    2
+   ],
+   "rents": [
+    3543,
+    3784,
+    4518
+   ]
+  }
+ },
+ {
   "id": "2ca4b52eea22",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
