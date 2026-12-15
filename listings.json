@@ -1,5 +1,20 @@
 [
  {
+  "id": "6e2ed86cf923",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-15T23:19:05.010Z",
+  "title": null,
+  "text": "1309 Findlay Ave. Unit 4A",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "8b6879792505",
   "source_id": "mgny",
   "source_name": "MGNY Consulting",
