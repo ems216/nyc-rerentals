@@ -1,5 +1,42 @@
 [
  {
+  "id": "8b6879792505",
+  "source_id": "mgny",
+  "source_name": "MGNY Consulting",
+  "source_url": "https://mgnyconsulting.com/listings/",
+  "found_at": "2026-12-15T21:12:05.258Z",
+  "title": "146-61 105 Avenue",
+  "text": "146-61 105 Avenue, Queens, NY 11435",
+  "links": [
+   {
+    "text": "146-61 105 Avenue 146-61 105 Avenue, Queens, NY 11435 $118,869 - $198,510 1 Unit",
+    "url": "https://mgnyconsulting.com/listing/146-61-105-avenue/"
+   }
+  ],
+  "tags": {
+   "boroughs": [
+    "Queens"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "6602d79a0c84",
+  "source_id": "mgny",
+  "source_name": "MGNY Consulting",
+  "source_url": "https://mgnyconsulting.com/listings/",
+  "found_at": "2026-12-15T21:12:05.258Z",
+  "title": "$118,869 - $198,510",
+  "text": "",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "599ca5da8f40",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
