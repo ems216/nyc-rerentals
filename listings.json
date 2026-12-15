@@ -1,5 +1,52 @@
 [
  {
+  "id": "2ca4b52eea22",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-15T17:40:22.865Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "540 Fulton St.",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "7fd303e7c53d",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-15T17:40:22.865Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $3,047.74",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    3047
+   ]
+  }
+ },
+ {
+  "id": "3c473cafe60c",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-15T17:40:22.865Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $108,196.80 -$95,040.00\n2 PEOPLE $108,196.80 -$108,560.00\n3 PEOPLE $108,196.80 -$122,160.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "6ad072dbd1cb",
   "source_id": "pronto",
   "source_name": "Pronto Housing",
