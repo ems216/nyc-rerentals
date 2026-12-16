@@ -1,5 +1,41 @@
 [
  {
+  "id": "c31ef2db6346",
+  "source_id": "iaffordny",
+  "source_name": "iAffordNY",
+  "source_url": "https://iaffordny.com/re-rentals",
+  "found_at": "2026-12-16T15:42:05.590Z",
+  "title": null,
+  "text": "1527 New York Avenue - 1026 Unit 2F Brooklyn",
+  "links": [],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "404943914efc",
+  "source_id": "iaffordny",
+  "source_name": "iAffordNY",
+  "source_url": "https://iaffordny.com/re-rentals",
+  "found_at": "2026-12-16T15:42:05.590Z",
+  "title": "1527 New York Avenue - 1026 Unit 2F",
+  "text": "Rent:$2,518.22\nHousehold:1 Person - 3 People\nUnits:1-Bedroom",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    1
+   ],
+   "rents": [
+    2518
+   ]
+  }
+ },
+ {
   "id": "6e2ed86cf923",
   "source_id": "taxace",
   "source_name": "Taxace NY",
