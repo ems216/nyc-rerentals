@@ -1,5 +1,24 @@
 [
  {
+  "id": "fd75a1c9f22c",
+  "source_id": "iaffordny",
+  "source_name": "iAffordNY",
+  "source_url": "https://iaffordny.com/re-rentals",
+  "found_at": "2026-12-16T23:34:33.595Z",
+  "title": "1527 New York Avenue - 1026 Unit 2F",
+  "text": "Rent:$2,518.22\nHousehold:1 Person - 3 People\nUnits:1-Bedroom",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    1
+   ],
+   "rents": [
+    2518
+   ]
+  }
+ },
+ {
   "id": "ec68418b3a8c",
   "source_id": "housingpartnership",
   "source_name": "Housing Partnership",
