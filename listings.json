@@ -1,5 +1,87 @@
 [
  {
+  "id": "ec68418b3a8c",
+  "source_id": "housingpartnership",
+  "source_name": "Housing Partnership",
+  "source_url": "https://www.housingpartnership.com/services/current-vacancies",
+  "found_at": "2026-12-16T16:41:01.953Z",
+  "title": null,
+  "text": "Renaissance HDFC (Homeownership) 540 Waverly Belle Gardens (Homeownership)\n3 Active Listings Rental 1Homeownership 2 No Vacancies 9",
+  "links": [
+   {
+    "text": "Renaissance HDFC (Homeownership)",
+    "url": "https://www.housingpartnership.com/services/current-vacancies/renaissance-hdfc"
+   },
+   {
+    "text": "540 Waverly",
+    "url": "https://www.housingpartnership.com/services/current-vacancies/540-waverly"
+   },
+   {
+    "text": "Belle Gardens (Homeownership)",
+    "url": "https://www.housingpartnership.com/services/current-vacancies/belle-gardens"
+   }
+  ],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "718c06be4810",
+  "source_id": "housingpartnership",
+  "source_name": "Housing Partnership",
+  "source_url": "https://www.housingpartnership.com/services/current-vacancies",
+  "found_at": "2026-12-16T16:41:01.953Z",
+  "title": "Active Listings",
+  "text": "Architectural rendering of 540 Waverly Ave, a modern brick residential building in Clinton Hill, Brooklyn\nActive·Rental",
+  "links": [],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "c27d0e595794",
+  "source_id": "housingpartnership",
+  "source_name": "Housing Partnership",
+  "source_url": "https://www.housingpartnership.com/services/current-vacancies",
+  "found_at": "2026-12-16T16:41:01.953Z",
+  "title": "540 Waverly",
+  "text": "Address\n540 Waverly Ave, Brooklyn, NY 11238\nAMI Level\n80%, 130%\nView Details",
+  "links": [
+   {
+    "text": "540 Waverly",
+    "url": "https://www.housingpartnership.com/services/current-vacancies/540-waverly"
+   }
+  ],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "9642df7e459b",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-16T16:41:01.953Z",
+  "title": null,
+  "text": "VouchersPets OKParking",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "c31ef2db6346",
   "source_id": "iaffordny",
   "source_name": "iAffordNY",
