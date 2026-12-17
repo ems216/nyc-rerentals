@@ -1,5 +1,52 @@
 [
  {
+  "id": "d70ef8c42910",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-17T21:39:56.910Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "67 Herkimer",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "f61bb5561451",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-17T21:39:56.910Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $2,361.28",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2361
+   ]
+  }
+ },
+ {
+  "id": "e2909d2ce000",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-17T21:39:56.910Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $88,226.74 -$154,440.00\n2 PEOPLE $88,226.74 -$176,410.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "fd75a1c9f22c",
   "source_id": "iaffordny",
   "source_name": "iAffordNY",
