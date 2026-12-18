@@ -1,5 +1,41 @@
 [
  {
+  "id": "c322f334dc3d",
+  "source_id": "iaffordny",
+  "source_name": "iAffordNY",
+  "source_url": "https://iaffordny.com/re-rentals",
+  "found_at": "2026-12-18T17:37:31.026Z",
+  "title": null,
+  "text": "244 East 198th Street Unit 3G 1226 Bronx",
+  "links": [],
+  "tags": {
+   "boroughs": [
+    "Bronx"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "80f04c7fa9d8",
+  "source_id": "iaffordny",
+  "source_name": "iAffordNY",
+  "source_url": "https://iaffordny.com/re-rentals",
+  "found_at": "2026-12-18T17:37:31.026Z",
+  "title": "244 East 198th Street Unit 3G 1226",
+  "text": "Rent:$2,200\nHousehold:1 Person - 2 People\nUnits:Studio",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    0
+   ],
+   "rents": [
+    2200
+   ]
+  }
+ },
+ {
   "id": "d70ef8c42910",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
