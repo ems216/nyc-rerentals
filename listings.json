@@ -1,5 +1,25 @@
 [
  {
+  "id": "4479ac2a39ab",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-18T23:30:20.759Z",
+  "title": null,
+  "text": "Learn more\nGot it",
+  "links": [
+   {
+    "text": "Learn more",
+    "url": "https://www.google.com/policies/technologies/cookies/"
+   }
+  ],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "c322f334dc3d",
   "source_id": "iaffordny",
   "source_name": "iAffordNY",
