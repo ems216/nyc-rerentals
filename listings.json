@@ -1,5 +1,39 @@
 [
  {
+  "id": "b4d6dc400652",
+  "source_id": "tfc",
+  "source_name": "TF Cornerstone",
+  "source_url": "https://tfc.com/about/affordable-re-rentals",
+  "found_at": "2026-12-21T21:41:03.419Z",
+  "title": "165% Area Median Income (AMI) Units",
+  "text": "Studio | $2,912.56 | 1 Person | $103,151 - $196,020",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    0
+   ],
+   "rents": [
+    2912
+   ]
+  }
+ },
+ {
+  "id": "8b69c73f0448",
+  "source_id": "tfc",
+  "source_name": "TF Cornerstone",
+  "source_url": "https://tfc.com/about/affordable-re-rentals",
+  "found_at": "2026-12-21T21:41:03.419Z",
+  "title": "165% Area Median Income (AMI) Units",
+  "text": "2 People | $103,151 - $223,905",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "4479ac2a39ab",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
