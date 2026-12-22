@@ -1,5 +1,110 @@
 [
  {
+  "id": "5023941f34cc",
+  "source_id": "iaffordny",
+  "source_name": "iAffordNY",
+  "source_url": "https://iaffordny.com/re-rentals",
+  "found_at": "2026-12-22T21:38:21.357Z",
+  "title": "244 East 198th Street Unit 3G 1226",
+  "text": "Rent:$2,200\nHousehold:1 Person - 2 People\nUnits:Studio",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    0
+   ],
+   "rents": [
+    2200
+   ]
+  }
+ },
+ {
+  "id": "68399fa223a6",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-22T21:38:21.357Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $2,164.04",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2164
+   ]
+  }
+ },
+ {
+  "id": "befa770ed1fd",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-22T21:38:21.357Z",
+  "title": null,
+  "text": "1499 Nostrand Avenue. Unit 2A",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "b9d9a27ed6e6",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-22T21:38:21.357Z",
+  "title": null,
+  "text": "Rent: $2,481.01",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2481
+   ]
+  }
+ },
+ {
+  "id": "b3f01b911426",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-22T21:38:21.357Z",
+  "title": null,
+  "text": "Min Income: $94,663 - $198,510",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "1f50dbf86c6a",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-22T21:38:21.357Z",
+  "title": "Rent $2,481.01",
+  "text": "Apply",
+  "links": [
+   {
+    "text": "Apply",
+    "url": "https://forms.clickup.com/14203750/f/dhev6-30733/96YDEGQ3G09VS0LX13"
+   }
+  ],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2481
+   ]
+  }
+ },
+ {
   "id": "650603ab5c65",
   "source_id": "sjp",
   "source_name": "SJP",
