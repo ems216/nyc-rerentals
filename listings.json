@@ -1,5 +1,27 @@
 [
  {
+  "id": "650603ab5c65",
+  "source_id": "sjp",
+  "source_name": "SJP",
+  "source_url": "https://www.sjpny.com/affordable-rerentals",
+  "found_at": "2026-12-22T04:51:41.327Z",
+  "title": null,
+  "text": "December 21, 2026\nAvailable Re-Rental Apartment in East Flatbush, Brooklyn",
+  "links": [
+   {
+    "text": "340 Lenox Road Apt 10C__2__lo-res - Copy.jpg",
+    "url": "https://www.sjpny.com/apartment-listings/available-re-rental-apartment-in-flatbush-10-c-nole"
+   }
+  ],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "b4d6dc400652",
   "source_id": "tfc",
   "source_name": "TF Cornerstone",
