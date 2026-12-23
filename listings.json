@@ -1,5 +1,52 @@
 [
  {
+  "id": "9ecd2488cd62",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-23T23:39:21.234Z",
+  "title": null,
+  "text": "$1,021.00/mo",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    1021
+   ]
+  }
+ },
+ {
+  "id": "8fe0139133c6",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-23T23:39:21.234Z",
+  "title": null,
+  "text": "1 | $50,021 | $71,280",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "3e04f83925ad",
+  "source_id": "pronto",
+  "source_name": "Pronto Housing",
+  "source_url": "https://prontohousingrentals.com/listings",
+  "found_at": "2026-12-23T23:39:21.234Z",
+  "title": null,
+  "text": "2 | $50,021 | $81,420",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "c0843af96f36",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
