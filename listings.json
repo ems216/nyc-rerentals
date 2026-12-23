@@ -1,5 +1,74 @@
 [
  {
+  "id": "ee395f0b5936",
+  "source_id": "sjp",
+  "source_name": "SJP",
+  "source_url": "https://www.sjpny.com/affordable-rerentals",
+  "found_at": "2026-12-23T19:48:33.788Z",
+  "title": null,
+  "text": "December 23, 2026\nAvailable Re-Rental Apartment in Crown Heights, Brooklyn",
+  "links": [
+   {
+    "text": "Jpeg1.jpg",
+    "url": "https://www.sjpny.com/apartment-listings/available-re-rental-apartment-in-crownheights-2c-pk-pr"
+   }
+  ],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "54f7bc303f6a",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-23T19:48:33.788Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Feel free to reach out with any questions!\nPhone: #929-484-1533, Email: 532neptune@taxsolute.com",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "5452701e584e",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-23T19:48:33.788Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $2,579.32",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2579
+   ]
+  }
+ },
+ {
+  "id": "ae0d8f5f0598",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-23T19:48:33.788Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "2 PEOPLE $103,313.83 - $176,410.00\n3 PEOPLE $103,313.83 - $198,510.00\n4 PEOPLE $103,313.83 - $220,480.00\n5 PEOPLE $103,313.83 - $238,160.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "3c5e79a03a3a",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
