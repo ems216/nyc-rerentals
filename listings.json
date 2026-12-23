@@ -1,5 +1,52 @@
 [
  {
+  "id": "3c5e79a03a3a",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-23T16:50:16.239Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "600 Crown St.",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "0ffb32a4a4bc",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-23T16:50:16.239Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $3000",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    3000
+   ]
+  }
+ },
+ {
+  "id": "1bfbc8fd97e6",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-23T16:50:16.239Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $111,497.14 -$154,440.00\n2 PEOPLE $111,497.14 -$176,410.00\n3 PEOPLE $111,497.14 -$198,510",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "9fe9fafd7302",
   "source_id": "mgny",
   "source_name": "MGNY Consulting",
