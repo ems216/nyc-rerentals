@@ -1,5 +1,37 @@
 [
  {
+  "id": "c0843af96f36",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-23T20:41:18.367Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $2,082.80\\ (rent increase may apply)",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2082
+   ]
+  }
+ },
+ {
+  "id": "f8ba2edde893",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-23T20:41:18.367Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $76,656.00 -$154,440.00\n2 PEOPLE $76,656.00 -$176,410.00\n3 PEOPLE $76,656.00 -$198,510.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "ee395f0b5936",
   "source_id": "sjp",
   "source_name": "SJP",
