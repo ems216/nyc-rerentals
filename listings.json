@@ -1,5 +1,69 @@
 [
  {
+  "id": "554c02ba427b",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-24T18:47:01.369Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $2,108 (rent increase may apply)",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2108
+   ]
+  }
+ },
+ {
+  "id": "def27d121b79",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-24T18:47:01.369Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $78,240.00 -$154,440.00\n2 PEOPLE $78,240.00 -$176,410.00\n3 PEOPLE $78,240.00 -$198,510.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "a9f91b1719d7",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-24T18:47:01.369Z",
+  "title": null,
+  "text": "Rent: $2,872",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2872
+   ]
+  }
+ },
+ {
+  "id": "c4f737da725d",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-24T18:47:01.369Z",
+  "title": null,
+  "text": "Min Income: $98,469 - $198,510",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "0123aa593189",
   "source_id": "iaffordny",
   "source_name": "iAffordNY",
