@@ -1,5 +1,59 @@
 [
  {
+  "id": "0123aa593189",
+  "source_id": "iaffordny",
+  "source_name": "iAffordNY",
+  "source_url": "https://iaffordny.com/re-rentals",
+  "found_at": "2026-12-24T16:48:50.064Z",
+  "title": "2510 Bedford Avenue Apartments - 0926 Multiple Units",
+  "text": "Rent:$3,000\nHousehold:2 People - 5 People\nUnits:2-Bedroom",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    2
+   ],
+   "rents": [
+    3000
+   ]
+  }
+ },
+ {
+  "id": "820918e8f376",
+  "source_id": "mgny",
+  "source_name": "MGNY Consulting",
+  "source_url": "https://mgnyconsulting.com/listings/",
+  "found_at": "2026-12-24T16:48:50.064Z",
+  "title": "517 West 134 Street Apartments",
+  "text": "517 West 134th Street",
+  "links": [
+   {
+    "text": "517 West 134 Street Apartments 517 West 134th Street $46,891 - $91,620 1 Unit",
+    "url": "https://mgnyconsulting.com/listing/517-west-134-street-apartments/"
+   }
+  ],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "d9aaf78deafa",
+  "source_id": "mgny",
+  "source_name": "MGNY Consulting",
+  "source_url": "https://mgnyconsulting.com/listings/",
+  "found_at": "2026-12-24T16:48:50.064Z",
+  "title": "$46,891 - $91,620",
+  "text": "",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "9ecd2488cd62",
   "source_id": "pronto",
   "source_name": "Pronto Housing",
