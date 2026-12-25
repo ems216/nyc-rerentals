@@ -1,5 +1,42 @@
 [
  {
+  "id": "80fda5424fbf",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-25T17:39:19.193Z",
+  "title": null,
+  "text": "1166 Fox Street. Unit 3G",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "d6614e1b337d",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-25T17:39:19.193Z",
+  "title": "Rent $3,186",
+  "text": "Apply",
+  "links": [
+   {
+    "text": "Apply",
+    "url": "https://forms.clickup.com/14203750/f/dhev6-30913/SA7MG325O1IYM0QJR2"
+   }
+  ],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    3186
+   ]
+  }
+ },
+ {
   "id": "554c02ba427b",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
