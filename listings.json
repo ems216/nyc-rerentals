@@ -1,5 +1,52 @@
 [
  {
+  "id": "8c21916998b5",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-28T16:53:04.104Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "598 Eagle Ave.",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "0ed9ac3ee44d",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-28T16:53:04.104Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $3,204.73",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    3204
+   ]
+  }
+ },
+ {
+  "id": "4427ebeaf9c6",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-28T16:53:04.104Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $116,322.17 -$154,440.00\n2 PEOPLE $116,322.17 -$176,410.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "80fda5424fbf",
   "source_id": "taxace",
   "source_name": "Taxace NY",
