@@ -1,5 +1,43 @@
 [
  {
+  "id": "8724836e78d5",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-28T18:50:27.298Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "69 Adams St.",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "840bff666ca3",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-28T18:50:27.298Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "INCOME GUIDELINES - 2 BED $3,835.00\n2 people $145,062.86 - $176,410\n3 people $145,062.86 - $198,510\n4 people $145,062.86 - $220,480\n5 People $145,062.86 - $238,160\nINCOME GUIDELINES - 1 BED $3,350.59\n1 person $123,517.37 - $154,440\n2 people $123,517.37 - $176,410\n3 people $123,517.37 - $198,510\nINCOME GUIDELINES - Studio $3,069.00\n1 person $111,668.57 - $154,440\n2 people $111,668.57 - $176,410",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    0,
+    1,
+    2
+   ],
+   "rents": [
+    3069,
+    3350,
+    3835
+   ]
+  }
+ },
+ {
   "id": "77d40f78ffbe",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
