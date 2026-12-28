@@ -1,5 +1,52 @@
 [
  {
+  "id": "77d40f78ffbe",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-28T17:48:27.431Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "2680 Creston Ave.",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "0dff60a9a288",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-28T17:48:27.431Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $3,403.79",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    3403
+   ]
+  }
+ },
+ {
+  "id": "62a15d5376ae",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-28T17:48:27.431Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $126,301.37 -$154,440.00\n2 PEOPLE $126,301.37 -$176,410.00\n3 PEOPLE $126,301.37 -$198,510",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "8c21916998b5",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
