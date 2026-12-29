@@ -1,5 +1,35 @@
 [
  {
+  "id": "5843dc991658",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-29T17:45:14.598Z",
+  "title": null,
+  "text": "3165 Villa Avenue. Unit 9F",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "46493fd227ca",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-29T17:45:14.598Z",
+  "title": null,
+  "text": "Min Income: $104,058 - $176,410",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "8724836e78d5",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
