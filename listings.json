@@ -1,5 +1,24 @@
 [
  {
+  "id": "32397515b701",
+  "source_id": "iaffordny",
+  "source_name": "iAffordNY",
+  "source_url": "https://iaffordny.com/re-rentals",
+  "found_at": "2026-12-29T20:45:10.145Z",
+  "title": "1634 Church Avenue - 1226 Unit 8E",
+  "text": "Rent:$2,251\nHousehold:1 Person - 3 People\nUnits:1-Bedroom",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    1
+   ],
+   "rents": [
+    2251
+   ]
+  }
+ },
+ {
   "id": "839cbdce2e33",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
