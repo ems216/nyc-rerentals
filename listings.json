@@ -1,5 +1,37 @@
 [
  {
+  "id": "839cbdce2e33",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-29T18:51:52.914Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $2,566.14",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2566
+   ]
+  }
+ },
+ {
+  "id": "5cbb14355c76",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-29T18:51:52.914Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $93,947.66 -$154,440.00\n2 PEOPLE $93,947.66 -$176,410.00\n3 PEOPLE $93,947.66 -$198,510.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "5843dc991658",
   "source_id": "taxace",
   "source_name": "Taxace NY",
