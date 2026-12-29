@@ -1,5 +1,20 @@
 [
  {
+  "id": "4708ea4c9ac5",
+  "source_id": "mns",
+  "source_name": "MNS",
+  "source_url": "https://www.mns.com/affordable_units",
+  "found_at": "2026-12-29T21:41:57.279Z",
+  "title": "Availability",
+  "text": "address | Unit | Int SQft | Outdoor Space | bed | bath | price | floorplanfp | Video TOURVideo",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "32397515b701",
   "source_id": "iaffordny",
   "source_name": "iAffordNY",
