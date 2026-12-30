@@ -1,5 +1,23 @@
 [
  {
+  "id": "e1f131a6ef11",
+  "source_id": "afny",
+  "source_name": "AFNY",
+  "source_url": "https://afny.org/re-rentals",
+  "found_at": "2026-12-30T16:48:04.068Z",
+  "title": "The 88 aka 153-10 88th Avenue Apartments - 0326 Multiple Units",
+  "text": "Rent:$2157.75 - $3159.56",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2157,
+    3159
+   ]
+  }
+ },
+ {
   "id": "39eff3cbd127",
   "source_id": "affordablelivingnyc",
   "source_name": "Affordable Living NYC",
