@@ -1,5 +1,67 @@
 [
  {
+  "id": "c8789d142499",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-30T18:51:46.850Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Available Again",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "1c314e08aff5",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-30T18:51:46.850Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1068 Fulton St.",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "c5acf08fb557",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-30T18:51:46.850Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $2,001.22",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2001
+   ]
+  }
+ },
+ {
+  "id": "2938692d9840",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-30T18:51:46.850Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $72,933.26 -$154,440.00\n2 PEOPLE $72,933.26 -$176,410.00\n3 PEOPLE $72,933.26 -$198,510",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "e1f131a6ef11",
   "source_id": "afny",
   "source_name": "AFNY",
