@@ -1,5 +1,27 @@
 [
  {
+  "id": "a8997347fa0c",
+  "source_id": "tfc",
+  "source_name": "TF Cornerstone",
+  "source_url": "https://tfc.com/about/affordable-re-rentals",
+  "found_at": "2026-12-30T00:57:17.291Z",
+  "title": "Building Information",
+  "text": "2-20 Malt Drive is a 33-story rental building on the East River waterfront in Hunter's Point South, a neighborhood on the Long Island City shoreline. Studios, 1-, and 2-bedroom apartments look out over Manhattan, Brooklyn, and Queens through oversized windows, and select homes include private terraces.",
+  "links": [],
+  "tags": {
+   "boroughs": [
+    "Brooklyn",
+    "Manhattan",
+    "Queens"
+   ],
+   "bedrooms": [
+    0,
+    2
+   ],
+   "rents": []
+  }
+ },
+ {
   "id": "4708ea4c9ac5",
   "source_id": "mns",
   "source_name": "MNS",
