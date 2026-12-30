@@ -1,5 +1,37 @@
 [
  {
+  "id": "39eff3cbd127",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-30T15:50:40.432Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "Rent: $2147.48",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2147
+   ]
+  }
+ },
+ {
+  "id": "cc701431eb8d",
+  "source_id": "affordablelivingnyc",
+  "source_name": "Affordable Living NYC",
+  "source_url": "https://sites.google.com/affordablelivingnyc.com/hpd/home",
+  "found_at": "2026-12-30T15:50:40.432Z",
+  "title": "Re-Rentals Availabilities",
+  "text": "1 PERSON $80,210.74 -$154,440.00\n2 PEOPLE $80,210.74 -$176,410.00\n3 PEOPLE $80,210.74 -$198,510.00",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
   "id": "a8997347fa0c",
   "source_id": "tfc",
   "source_name": "TF Cornerstone",
