@@ -1,5 +1,42 @@
 [
  {
+  "id": "4a9fbb840e11",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-31T17:45:30.475Z",
+  "title": null,
+  "text": "1309 Findlay Avenue. Unit 2B",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "4218259b0e86",
+  "source_id": "taxace",
+  "source_name": "Taxace NY",
+  "source_url": "https://www.taxaceny.com/projects-8",
+  "found_at": "2026-12-31T17:45:30.475Z",
+  "title": "Rent $2,998",
+  "text": "Apply",
+  "links": [
+   {
+    "text": "Apply",
+    "url": "https://forms.clickup.com/14203750/f/dhev6-32313/0F58N8D68RTZ6SDWWC"
+   }
+  ],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [],
+   "rents": [
+    2998
+   ]
+  }
+ },
+ {
   "id": "eb22f11fab10",
   "source_id": "taxace",
   "source_name": "Taxace NY",
