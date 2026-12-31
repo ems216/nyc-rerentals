@@ -1,5 +1,41 @@
 [
  {
+  "id": "4208c26407bd",
+  "source_id": "iaffordny",
+  "source_name": "iAffordNY",
+  "source_url": "https://iaffordny.com/re-rentals",
+  "found_at": "2026-12-31T22:39:41.860Z",
+  "title": null,
+  "text": "3308 Glenwood Road Apartments - 1226 Unit 3B Brooklyn",
+  "links": [],
+  "tags": {
+   "boroughs": [
+    "Brooklyn"
+   ],
+   "bedrooms": [],
+   "rents": []
+  }
+ },
+ {
+  "id": "e59972800019",
+  "source_id": "iaffordny",
+  "source_name": "iAffordNY",
+  "source_url": "https://iaffordny.com/re-rentals",
+  "found_at": "2026-12-31T22:39:41.860Z",
+  "title": "3308 Glenwood Road Apartments - 1226 Unit 3B",
+  "text": "Rent:$2,800\nHousehold:1 Person - 3 People\nUnits:1-Bedroom",
+  "links": [],
+  "tags": {
+   "boroughs": [],
+   "bedrooms": [
+    1
+   ],
+   "rents": [
+    2800
+   ]
+  }
+ },
+ {
   "id": "4a9fbb840e11",
   "source_id": "taxace",
   "source_name": "Taxace NY",
